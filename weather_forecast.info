@@ -1,0 +1,8 @@
+; Generated with Backdrop's 'Add-on Generator' module.
+type = module
+backdrop = 1.x
+name = Weather Forecast
+description = Provides blocks that show the weather forecast for given locations.
+maintainers[NormPlum] = Norm Plum
+package = Other
+tags[] = Blocks
